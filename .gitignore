@@ -1,0 +1,5 @@
+.local-ojs/
+vendor/
+*.zip
+*.tar.gz
+dist/

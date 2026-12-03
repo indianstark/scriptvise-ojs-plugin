@@ -1,0 +1,330 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Scriptvise for OJS 1.0\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "plugins.generic.scriptvise.displayName"
+msgstr "Scriptvise"
+
+msgid "plugins.generic.scriptvise.description"
+msgstr "Check submission files for plagiarism and AI-generated text with Scriptvise: one click beside each file, with the report and its download right there. Requires a Scriptvise publisher account."
+
+msgid "plugins.generic.scriptvise.service.plagiarism"
+msgstr "Plagiarism + AI Detection"
+
+msgid "plugins.generic.scriptvise.action.plagiarism"
+msgstr "Check plagiarism"
+
+msgid "plugins.generic.scriptvise.author.action"
+msgstr "Check plagiarism"
+
+msgid "plugins.generic.scriptvise.author.title"
+msgstr "Check your manuscript with Scriptvise"
+
+msgid "plugins.generic.scriptvise.author.intro"
+msgstr "Scriptvise compares your manuscript with published sources and also estimates which passages read as AI-generated. You run this check yourself, on the Scriptvise website:"
+
+msgid "plugins.generic.scriptvise.author.step1"
+msgstr "Create a free Scriptvise account, or sign in if you have one."
+
+msgid "plugins.generic.scriptvise.author.step2"
+msgstr "Upload your manuscript ({$file}) there. Scriptvise shows the price before you pay."
+
+msgid "plugins.generic.scriptvise.author.step3"
+msgstr "Pay Scriptvise directly. Your results and PDF reports are in your Scriptvise account."
+
+msgid "plugins.generic.scriptvise.author.open"
+msgstr "Check on Scriptvise"
+
+msgid "plugins.generic.scriptvise.author.register"
+msgstr "Create a Scriptvise account"
+
+msgid "plugins.generic.scriptvise.author.privacy"
+msgstr "Nothing is sent from {$journal} to Scriptvise, and the journal does not see your result unless you share it. This check is separate from any checks the journal makes."
+
+msgid "plugins.generic.scriptvise.author.sandbox"
+msgstr "Test setup: these links go to the Scriptvise test site, where nothing is charged."
+
+msgid "plugins.generic.scriptvise.author.off"
+msgstr "This journal does not offer the Scriptvise link to authors."
+
+msgid "plugins.generic.scriptvise.settings.authorLink"
+msgstr "Show authors a \"Check plagiarism\" link beside their files. It opens a popup that sends them to Scriptvise, where they register and pay themselves. The journal is not charged, and nothing is sent from OJS."
+
+msgid "plugins.generic.scriptvise.error.otherConnection"
+msgstr "This report was made through an earlier connection of this journal to Scriptvise, so it cannot be downloaded here any more. Use Delete report beside it and check the file again for a new report, or ask Scriptvise for this one."
+
+msgid "plugins.generic.scriptvise.settings.editors"
+msgstr "Editors"
+
+msgid "plugins.generic.scriptvise.settings.confirmPrice"
+msgstr "Show editors the price and ask them to confirm it before each check. When this is off (the default), editors start a check with one click and are not shown prices; the checks are paid from your organisation's prepaid Scriptvise credit, as agreed when you connected."
+
+msgid "plugins.generic.scriptvise.settings.billingAgreement"
+msgstr "By connecting, your organisation agrees that every check your editors start from OJS is paid from its prepaid Scriptvise credit, at the prices in your Scriptvise account. An administrator adds credit by card at scriptvise.com: at least US$200 the first time, from US$50 after that. Each purchase can be used for 12 months and is not refundable. Editors do not pay, and they are not asked to confirm prices unless you switch that on below."
+
+msgid "plugins.generic.scriptvise.settings.billingAgreed"
+msgstr "Checks your editors start are paid from {$organization}'s prepaid Scriptvise credit. Editors do not pay."
+
+msgid "plugins.generic.scriptvise.oneClick.help"
+msgstr "Clicking Start sends this file to Scriptvise. You do not pay anything: the check is paid from the journal's prepaid Scriptvise credit."
+
+msgid "plugins.generic.scriptvise.settings.authors"
+msgstr "Authors"
+
+msgid "plugins.generic.scriptvise.action.any"
+msgstr "Scriptvise checks"
+
+msgid "plugins.generic.scriptvise.column"
+msgstr "Scriptvise"
+
+msgid "plugins.generic.scriptvise.column.tooltip"
+msgstr "Price, run and download Scriptvise checks for this file"
+
+msgid "plugins.generic.scriptvise.state.running"
+msgstr "Checking…"
+
+msgid "plugins.generic.scriptvise.state.ready"
+msgstr "Report ready"
+
+msgid "plugins.generic.scriptvise.state.failed"
+msgstr "Check failed"
+
+msgid "plugins.generic.scriptvise.dialogTitle"
+msgstr "Scriptvise: {$file}"
+
+msgid "plugins.generic.scriptvise.sandbox"
+msgstr "Sandbox"
+
+msgid "plugins.generic.scriptvise.sandboxNotice"
+msgstr "Sandbox connection: test prices and TEST reports. Nothing is charged and no real comparison is made."
+
+msgid "plugins.generic.scriptvise.notConnected"
+msgstr "This journal is not connected to Scriptvise yet. A journal manager can connect it in the plugin settings (Website settings → Plugins → Scriptvise → Settings)."
+
+msgid "plugins.generic.scriptvise.openSettings"
+msgstr "Open plugin settings"
+
+msgid "plugins.generic.scriptvise.connectedAs"
+msgstr "Checks are ordered for {$organization} and paid from its prepaid Scriptvise credit."
+
+msgid "plugins.generic.scriptvise.getPrice"
+msgstr "Get price"
+
+msgid "plugins.generic.scriptvise.gettingPrice"
+msgstr "Getting the price from Scriptvise…"
+
+msgid "plugins.generic.scriptvise.coversWords"
+msgstr "Covers up to {$words} words."
+
+msgid "plugins.generic.scriptvise.billedTo"
+msgstr "Paid from {$organization}'s prepaid Scriptvise credit."
+
+msgid "plugins.generic.scriptvise.reuse"
+msgstr "Scriptvise already checked this exact file for your organisation in the last 30 days, so this check reuses that report at no charge."
+
+msgid "plugins.generic.scriptvise.priceValid"
+msgstr "This price is valid for {$minutes} more minutes."
+
+msgid "plugins.generic.scriptvise.confirmPrice"
+msgstr "I confirm the price of {$price} for this check."
+
+msgid "plugins.generic.scriptvise.authorPermission"
+msgstr "The author has given permission for this manuscript's text to be analysed by a third-party AI service for this check."
+
+msgid "plugins.generic.scriptvise.whatIsSent"
+msgstr "Only after you start the check is this file sent to Scriptvise. Nothing is sent or charged before that."
+
+msgid "plugins.generic.scriptvise.start"
+msgstr "Start {$service}"
+
+msgid "plugins.generic.scriptvise.running"
+msgstr "Scriptvise is checking this file."
+
+msgid "plugins.generic.scriptvise.runningHelp"
+msgstr "This usually takes a few minutes. You can close this window: the status is shown beside the file, and the report will be here when it is ready."
+
+msgid "plugins.generic.scriptvise.similarText"
+msgstr "of the text matches other sources"
+
+msgid "plugins.generic.scriptvise.matchedWords"
+msgstr "{$matched} of {$total} words matched."
+
+msgid "plugins.generic.scriptvise.similarityTitle"
+msgstr "Plagiarism (similarity)"
+
+msgid "plugins.generic.scriptvise.aiTitle"
+msgstr "AI detection"
+
+msgid "plugins.generic.scriptvise.aiText"
+msgstr "of the text may be AI-generated"
+
+msgid "plugins.generic.scriptvise.aiHuman"
+msgstr "Human-written: {$human}%"
+
+msgid "plugins.generic.scriptvise.aiMissing"
+msgstr "AI result not available for this file. This does not mean the text has no AI-generated passages."
+
+msgid "plugins.generic.scriptvise.testReport"
+msgstr "This is a TEST report from the Scriptvise sandbox."
+
+msgid "plugins.generic.scriptvise.charged"
+msgstr "Charged: {$price}."
+
+msgid "plugins.generic.scriptvise.wordsChecked"
+msgstr "{$words} words checked."
+
+msgid "plugins.generic.scriptvise.download"
+msgstr "Download report (PDF)"
+
+msgid "plugins.generic.scriptvise.reportDeleted"
+msgstr "The report is no longer available at Scriptvise (reports are kept for 90 days)."
+
+msgid "plugins.generic.scriptvise.withdraw"
+msgstr "Delete report"
+
+msgid "plugins.generic.scriptvise.withdraw.confirm"
+msgstr "Ask Scriptvise to delete this report? It cannot be downloaded again afterwards. The charge for a finished check is not refunded."
+
+msgid "plugins.generic.scriptvise.withdrawn"
+msgstr "This check was deleted at Scriptvise."
+
+msgid "plugins.generic.scriptvise.notCharged"
+msgstr "A failed check is not charged."
+
+msgid "plugins.generic.scriptvise.tryAgain"
+msgstr "Get a new price and try again"
+
+msgid "plugins.generic.scriptvise.connect.done"
+msgstr "Connected to Scriptvise organisation {$organization}."
+
+msgid "plugins.generic.scriptvise.connect.denied"
+msgstr "The connection to Scriptvise was not allowed. Nothing was changed."
+
+msgid "plugins.generic.scriptvise.connect.expired"
+msgstr "This Scriptvise sign-in has expired or was started by someone else. Please click \"Connect to Scriptvise\" again."
+
+msgid "plugins.generic.scriptvise.connect.notAdmin"
+msgstr "The Scriptvise user who signed in is not an administrator of that Scriptvise organisation."
+
+msgid "plugins.generic.scriptvise.settings.intro"
+msgstr "Scriptvise checks submission files for plagiarism and AI-generated text. Your journal needs a Scriptvise publisher account, in which you register this OJS site to get its client ID and secret. Editors start checks with one click, the checks are paid from your organisation's prepaid Scriptvise credit, and editors never pay."
+
+msgid "plugins.generic.scriptvise.settings.connection"
+msgstr "Connection"
+
+msgid "plugins.generic.scriptvise.settings.connectedTo"
+msgstr "Connected to {$organization}"
+
+msgid "plugins.generic.scriptvise.settings.notConnected"
+msgstr "Not connected. Sign in at Scriptvise as an administrator of your organisation to connect this journal."
+
+msgid "plugins.generic.scriptvise.settings.enterCredentialsFirst"
+msgstr "Enter and save the client ID and secret below, then open these settings again to connect."
+
+msgid "plugins.generic.scriptvise.settings.connect"
+msgstr "Connect to Scriptvise"
+
+msgid "plugins.generic.scriptvise.settings.reconnect"
+msgstr "Connect again"
+
+msgid "plugins.generic.scriptvise.settings.disconnect"
+msgstr "Disconnect"
+
+msgid "plugins.generic.scriptvise.settings.disconnect.confirm"
+msgstr "Disconnect this journal from Scriptvise? Editors will not be able to order checks until it is connected again. Reports already made stay at Scriptvise."
+
+msgid "plugins.generic.scriptvise.settings.credentials"
+msgstr "Scriptvise client"
+
+msgid "plugins.generic.scriptvise.settings.environment"
+msgstr "Scriptvise environment"
+
+msgid "plugins.generic.scriptvise.settings.environment.sandbox"
+msgstr "Sandbox (testing: test prices, TEST reports, nothing charged)"
+
+msgid "plugins.generic.scriptvise.settings.environment.production"
+msgstr "Production (real checks, paid from your organisation's prepaid credit)"
+
+msgid "plugins.generic.scriptvise.settings.clientId"
+msgstr "Client ID"
+
+msgid "plugins.generic.scriptvise.settings.clientId.invalid"
+msgstr "A Scriptvise client ID looks like svc_test_… or svc_live_…."
+
+msgid "plugins.generic.scriptvise.settings.clientId.environment"
+msgstr "This client ID is for the other environment: sandbox clients start with svc_test_, production clients with svc_live_."
+
+msgid "plugins.generic.scriptvise.settings.clientSecret"
+msgstr "Client secret"
+
+msgid "plugins.generic.scriptvise.settings.secretKept"
+msgstr "A secret is saved. Leave this blank to keep it."
+
+msgid "plugins.generic.scriptvise.settings.webhookSecret"
+msgstr "Webhook secret (optional)"
+
+msgid "plugins.generic.scriptvise.settings.webhookSecret.help"
+msgstr "With it, Scriptvise tells OJS as soon as a check finishes. Without it, OJS asks Scriptvise for the status while the check dialog is open and whenever it is opened."
+
+msgid "plugins.generic.scriptvise.settings.register"
+msgstr "To get the client ID and secrets, sign in at Scriptvise as an administrator of your publisher account, open Organisations → Your OJS sites, and register this OJS site with the address below. Scriptvise shows the client ID and secrets once: copy them into the fields above."
+
+msgid "plugins.generic.scriptvise.settings.siteAddress"
+msgstr "This OJS site's address (enter it at Scriptvise):"
+
+msgid "plugins.generic.scriptvise.settings.derived"
+msgstr "Scriptvise derives these from it:"
+
+msgid "plugins.generic.scriptvise.settings.redirectUri"
+msgstr "Return address (redirect URI):"
+
+msgid "plugins.generic.scriptvise.settings.webhookUrl"
+msgstr "Notification address (webhook URL):"
+
+
+msgid "plugins.generic.scriptvise.error.notConfigured"
+msgstr "Enter the Scriptvise client ID and secret in the plugin settings first."
+
+msgid "plugins.generic.scriptvise.error.notConnected"
+msgstr "This journal is not connected to Scriptvise. A journal manager can connect it in the plugin settings."
+
+msgid "plugins.generic.scriptvise.error.reconnect"
+msgstr "The Scriptvise settings changed. A journal manager needs to connect to Scriptvise again."
+
+msgid "plugins.generic.scriptvise.error.unsupportedFile"
+msgstr "Scriptvise can check PDF and Word (.docx) files only."
+
+msgid "plugins.generic.scriptvise.error.fileMissing"
+msgstr "This file could not be found in OJS's file storage."
+
+msgid "plugins.generic.scriptvise.error.fileTooLarge"
+msgstr "Scriptvise can check files up to 25 MB."
+
+msgid "plugins.generic.scriptvise.error.fileChanged"
+msgstr "This file was changed after it was priced. Please get a new price."
+
+msgid "plugins.generic.scriptvise.error.priceChanged"
+msgstr "The price changed. Please confirm the current price."
+
+msgid "plugins.generic.scriptvise.error.confirmPrice"
+msgstr "Please tick the box to confirm the price first."
+
+msgid "plugins.generic.scriptvise.error.authorPermission"
+msgstr "This check needs the author's permission. Please confirm it first."
+
+msgid "plugins.generic.scriptvise.error.quoteExpired"
+msgstr "The price had expired, so a new price was asked for. Please confirm it."
+
+msgid "plugins.generic.scriptvise.error.failed"
+msgstr "Scriptvise could not complete this check. Nothing was charged."
+
+msgid "plugins.generic.scriptvise.error.reportNotReady"
+msgstr "The report is not ready yet."
+
+msgid "plugins.generic.scriptvise.error.network"
+msgstr "OJS could not reach the server. Please try again."
